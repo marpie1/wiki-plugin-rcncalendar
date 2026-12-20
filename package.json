@@ -1,0 +1,13 @@
+{
+  "name": "wiki-plugin-rcncalendar",
+  "version": "0.1.1",
+  "description": "Federated Wiki plugin: a community calendar on a page, by month or as a list, edited in the RCN Calendar and saved back",
+  "keywords": ["wiki", "federated wiki", "plugin", "rcn", "calendar"],
+  "author": "RCN Network <rcn@relocalizecreativity.net>",
+  "license": "MIT",
+  "main": "index.js",
+  "files": ["client/rcncalendar.js", "factory.json", "index.js", "pages", "README.md", "LICENSE"],
+  "scripts": { "test": "node tests/rcncalendar.test.js" },
+  "repository": { "type": "git", "url": "git+https://github.com/marpie1/wiki-plugin-rcncalendar.git" },
+  "homepage": "https://github.com/marpie1/wiki-plugin-rcncalendar"
+}

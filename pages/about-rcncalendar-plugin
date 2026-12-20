@@ -1,0 +1,389 @@
+{
+ "title": "About Rcncalendar Plugin",
+ "story": [
+  {
+   "type": "markdown",
+   "id": "ac5c110acdad0127",
+   "text": "The RCN Calendar plugin puts a community calendar on a wiki page. It shows a month as a list or a small grid. Click an event to read about it."
+  },
+  {
+   "type": "markdown",
+   "id": "6d729659c429679c",
+   "text": "## Try it"
+  },
+  {
+   "type": "rcncalendar",
+   "id": "ddd37f1fed87e767",
+   "text": "A made-up week on Maple Street\nMONTH 2027-02",
+   "calendar": {
+    "rcn": {
+     "tool": "calendar",
+     "format": 1
+    },
+    "name": "Maple Street",
+    "about": "Made up, to show the plugin.",
+    "timeZone": "America/Los_Angeles",
+    "places": {
+     "hall": {
+      "name": "Grange hall"
+     },
+     "library": {
+      "name": "Library"
+     }
+    },
+    "series": {},
+    "orgs": {},
+    "walks": [],
+    "events": [
+     {
+      "id": "m1",
+      "date": "2027-02-02",
+      "start": "18:00",
+      "end": "19:30",
+      "title": "Soup night",
+      "place": "hall",
+      "note": "Bring a bowl. Everyone here is made up.",
+      "links": [],
+      "sources": [],
+      "flags": [],
+      "edits": []
+     },
+     {
+      "id": "m2",
+      "date": "2027-02-04",
+      "start": "10:30",
+      "end": "11:00",
+      "title": "Story time",
+      "place": "library",
+      "note": "",
+      "links": [],
+      "sources": [],
+      "flags": [
+       {
+        "text": "Is there one every week?",
+        "status": "open"
+       }
+      ],
+      "edits": []
+     },
+     {
+      "id": "m3",
+      "date": "2027-02-06",
+      "start": "09:00",
+      "end": "13:00",
+      "title": "Tool repair day",
+      "place": "hall",
+      "note": "Someone will help you fix a lamp, a chair or a bicycle.",
+      "links": [],
+      "sources": [],
+      "flags": [],
+      "edits": []
+     }
+    ]
+   }
+  },
+  {
+   "type": "markdown",
+   "id": "fa1fad2384eba837",
+   "text": "## Changing a calendar"
+  },
+  {
+   "type": "markdown",
+   "id": "5c5622608272a6a7",
+   "text": "Press **Open to view or change ↗**. The calendar opens in its own tab. Add or change events there, then press **↩ Save to wiki**. Keep the wiki page open while you work."
+  },
+  {
+   "type": "markdown",
+   "id": "084c442488ff8603",
+   "text": "The whole calendar is kept in the wiki page. When someone forks the page, the calendar goes with it."
+  },
+  {
+   "type": "markdown",
+   "id": "899a1a2448bd0bc0",
+   "text": "If you are not the page's owner, your changes are saved in your own browser only."
+  },
+  {
+   "type": "markdown",
+   "id": "c808fb9d91d11d90",
+   "text": "## Showing a calendar kept somewhere else"
+  },
+  {
+   "type": "markdown",
+   "id": "c28a02fa16b7926b",
+   "text": "Double-click the item, away from its buttons, and add a line that begins with FROM and then the web address of the calendar. The page reads it again each time it opens."
+  },
+  {
+   "type": "markdown",
+   "id": "bec9b3c782118e7a",
+   "text": "The owner of the page also sees **Keep a copy on this page**. That puts the calendar in the page, so it can be changed there."
+  },
+  {
+   "type": "markdown",
+   "id": "f49592731128754c",
+   "text": "## Other lines you can add"
+  },
+  {
+   "type": "markdown",
+   "id": "696ea07f5ad8731e",
+   "text": "- SHOW, then the name on one of the calendar's buttons: opens on those events\n- VIEW month: opens on the grid\n- MONTH 2026-12: opens on that month"
+  },
+  {
+   "type": "markdown",
+   "id": "e5ee45198425bb26",
+   "text": "A calendar with hundreds of events makes a heavy page, because the wiki keeps every save. Use a FROM line for one that large."
+  },
+  {
+   "type": "markdown",
+   "id": "5079371a35387dff",
+   "text": "See [https://github.com/marpie1/wiki-plugin-rcncalendar GitHub] for the plugin source."
+  },
+  {
+   "type": "markdown",
+   "id": "f57a3868e13bb0bb",
+   "text": "*Marc Pierson and Claude Opus 5.5 · December 2026*",
+   "attribution": true
+  }
+ ],
+ "journal": [
+  {
+   "type": "create",
+   "item": {
+    "title": "About Rcncalendar Plugin",
+    "story": []
+   },
+   "date": 1797725746803,
+   "author": "Marc Pierson and Claude Opus 5.5"
+  },
+  {
+   "type": "add",
+   "id": "ac5c110acdad0127",
+   "item": {
+    "type": "markdown",
+    "id": "ac5c110acdad0127",
+    "text": "The RCN Calendar plugin puts a community calendar on a wiki page. It shows a month as a list or a small grid. Click an event to read about it."
+   },
+   "date": 1797725746804
+  },
+  {
+   "type": "add",
+   "id": "6d729659c429679c",
+   "item": {
+    "type": "markdown",
+    "id": "6d729659c429679c",
+    "text": "## Try it"
+   },
+   "date": 1797725746805,
+   "after": "ac5c110acdad0127"
+  },
+  {
+   "type": "add",
+   "id": "ddd37f1fed87e767",
+   "item": {
+    "type": "rcncalendar",
+    "id": "ddd37f1fed87e767",
+    "text": "A made-up week on Maple Street\nMONTH 2027-02",
+    "calendar": {
+     "rcn": {
+      "tool": "calendar",
+      "format": 1
+     },
+     "name": "Maple Street",
+     "about": "Made up, to show the plugin.",
+     "timeZone": "America/Los_Angeles",
+     "places": {
+      "hall": {
+       "name": "Grange hall"
+      },
+      "library": {
+       "name": "Library"
+      }
+     },
+     "series": {},
+     "orgs": {},
+     "walks": [],
+     "events": [
+      {
+       "id": "m1",
+       "date": "2027-02-02",
+       "start": "18:00",
+       "end": "19:30",
+       "title": "Soup night",
+       "place": "hall",
+       "note": "Bring a bowl. Everyone here is made up.",
+       "links": [],
+       "sources": [],
+       "flags": [],
+       "edits": []
+      },
+      {
+       "id": "m2",
+       "date": "2027-02-04",
+       "start": "10:30",
+       "end": "11:00",
+       "title": "Story time",
+       "place": "library",
+       "note": "",
+       "links": [],
+       "sources": [],
+       "flags": [
+        {
+         "text": "Is there one every week?",
+         "status": "open"
+        }
+       ],
+       "edits": []
+      },
+      {
+       "id": "m3",
+       "date": "2027-02-06",
+       "start": "09:00",
+       "end": "13:00",
+       "title": "Tool repair day",
+       "place": "hall",
+       "note": "Someone will help you fix a lamp, a chair or a bicycle.",
+       "links": [],
+       "sources": [],
+       "flags": [],
+       "edits": []
+      }
+     ]
+    }
+   },
+   "date": 1797725746806,
+   "after": "6d729659c429679c"
+  },
+  {
+   "type": "add",
+   "id": "fa1fad2384eba837",
+   "item": {
+    "type": "markdown",
+    "id": "fa1fad2384eba837",
+    "text": "## Changing a calendar"
+   },
+   "date": 1797725746807,
+   "after": "ddd37f1fed87e767"
+  },
+  {
+   "type": "add",
+   "id": "5c5622608272a6a7",
+   "item": {
+    "type": "markdown",
+    "id": "5c5622608272a6a7",
+    "text": "Press **Open to view or change ↗**. The calendar opens in its own tab. Add or change events there, then press **↩ Save to wiki**. Keep the wiki page open while you work."
+   },
+   "date": 1797725746808,
+   "after": "fa1fad2384eba837"
+  },
+  {
+   "type": "add",
+   "id": "084c442488ff8603",
+   "item": {
+    "type": "markdown",
+    "id": "084c442488ff8603",
+    "text": "The whole calendar is kept in the wiki page. When someone forks the page, the calendar goes with it."
+   },
+   "date": 1797725746809,
+   "after": "5c5622608272a6a7"
+  },
+  {
+   "type": "add",
+   "id": "899a1a2448bd0bc0",
+   "item": {
+    "type": "markdown",
+    "id": "899a1a2448bd0bc0",
+    "text": "If you are not the page's owner, your changes are saved in your own browser only."
+   },
+   "date": 1797725746810,
+   "after": "084c442488ff8603"
+  },
+  {
+   "type": "add",
+   "id": "c808fb9d91d11d90",
+   "item": {
+    "type": "markdown",
+    "id": "c808fb9d91d11d90",
+    "text": "## Showing a calendar kept somewhere else"
+   },
+   "date": 1797725746811,
+   "after": "899a1a2448bd0bc0"
+  },
+  {
+   "type": "add",
+   "id": "c28a02fa16b7926b",
+   "item": {
+    "type": "markdown",
+    "id": "c28a02fa16b7926b",
+    "text": "Double-click the item, away from its buttons, and add a line that begins with FROM and then the web address of the calendar. The page reads it again each time it opens."
+   },
+   "date": 1797725746812,
+   "after": "c808fb9d91d11d90"
+  },
+  {
+   "type": "add",
+   "id": "bec9b3c782118e7a",
+   "item": {
+    "type": "markdown",
+    "id": "bec9b3c782118e7a",
+    "text": "The owner of the page also sees **Keep a copy on this page**. That puts the calendar in the page, so it can be changed there."
+   },
+   "date": 1797725746813,
+   "after": "c28a02fa16b7926b"
+  },
+  {
+   "type": "add",
+   "id": "f49592731128754c",
+   "item": {
+    "type": "markdown",
+    "id": "f49592731128754c",
+    "text": "## Other lines you can add"
+   },
+   "date": 1797725746814,
+   "after": "bec9b3c782118e7a"
+  },
+  {
+   "type": "add",
+   "id": "696ea07f5ad8731e",
+   "item": {
+    "type": "markdown",
+    "id": "696ea07f5ad8731e",
+    "text": "- SHOW, then the name on one of the calendar's buttons: opens on those events\n- VIEW month: opens on the grid\n- MONTH 2026-12: opens on that month"
+   },
+   "date": 1797725746815,
+   "after": "f49592731128754c"
+  },
+  {
+   "type": "add",
+   "id": "e5ee45198425bb26",
+   "item": {
+    "type": "markdown",
+    "id": "e5ee45198425bb26",
+    "text": "A calendar with hundreds of events makes a heavy page, because the wiki keeps every save. Use a FROM line for one that large."
+   },
+   "date": 1797725746816,
+   "after": "696ea07f5ad8731e"
+  },
+  {
+   "type": "add",
+   "id": "5079371a35387dff",
+   "item": {
+    "type": "markdown",
+    "id": "5079371a35387dff",
+    "text": "See [https://github.com/marpie1/wiki-plugin-rcncalendar GitHub] for the plugin source."
+   },
+   "date": 1797725746817,
+   "after": "e5ee45198425bb26"
+  },
+  {
+   "type": "add",
+   "id": "f57a3868e13bb0bb",
+   "item": {
+    "type": "markdown",
+    "id": "f57a3868e13bb0bb",
+    "text": "*Marc Pierson and Claude Opus 5.5 · December 2026*",
+    "attribution": true
+   },
+   "date": 1797725746818,
+   "after": "5079371a35387dff"
+  }
+ ]
+}
